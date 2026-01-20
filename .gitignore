@@ -1,0 +1,16 @@
+/.venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+locust.log
+*.db
+.env
+.vscode/
+.idea/
+env/
+pip-wheel-metadata/
+dist/
+build/
+*.egg-info/
